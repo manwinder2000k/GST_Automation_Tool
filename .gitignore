@@ -1,0 +1,14 @@
+# Credentials — NEVER commit this
+.env
+
+# Dependencies
+node_modules/
+
+# Generated output files
+output/*.json
+output/*.csv
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+*.log

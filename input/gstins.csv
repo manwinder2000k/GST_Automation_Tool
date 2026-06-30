@@ -1,0 +1,15 @@
+# GST Input File — Bulk GSTIN Lookup
+# ─────────────────────────────────────────────────────────────────────────────
+# Instructions:
+#   - Add one GSTIN per line (15-character format, e.g. 27AAPFU0939F1ZV)
+#   - Lines starting with # are ignored (comments)
+#   - Blank lines are ignored
+#   - Then run: node src/index.js --file input/gstins.csv
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Example GSTINs (replace with your own):
+# 27AAPFU0939F1ZV
+# 07AAGCB4109H1Z0
+# 19AABCT3518Q1Z8
+# 29AAGCB4109H1Z1
+# 06AAACE4274D1ZY
